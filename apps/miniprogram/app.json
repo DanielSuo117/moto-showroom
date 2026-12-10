@@ -1,0 +1,8 @@
+{
+  "pages": ["pages/index/index"],
+  "window": {
+    "navigationBarTitleText": "摩托车展厅"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
